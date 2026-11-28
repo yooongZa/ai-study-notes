@@ -11,7 +11,6 @@ configuration:
     - private
     - templates
     - .obsidian
-    - "0[2-4]-*/**"
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
