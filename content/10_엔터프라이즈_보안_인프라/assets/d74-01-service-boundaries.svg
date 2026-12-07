@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
+<title id="title">정보가 통과하는 위치마다 확인하기</title>
+<desc id="desc">권한·개인정보·응답을 서로 다른 지점에서 검사합니다.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#718096"/></marker>
+<marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3869A8"/></marker>
+</defs>
+<style>text{font-family:'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;fill:#24354B} .title{font-weight:700} .muted{fill:#52657C}</style>
+<rect width="1200" height="980" fill="#FFFFFF"/>
+
+<text x="44" y="62" font-size="34" font-weight="700" text-anchor="start" style="fill:#24354B">정보가 통과하는 위치마다 확인하기</text>
+<text x="44" y="106" font-size="22" font-weight="400" text-anchor="start" style="fill:#52657C">권한·개인정보·응답을 서로 다른 지점에서 검사합니다.</text>
+<text x="170" y="160" font-size="22" font-weight="700" text-anchor="middle" style="fill:#966125">공격자가 노리는 지점</text>
+<text x="600" y="160" font-size="22" font-weight="700" text-anchor="middle" style="fill:#3869A8">서비스가 처리하는 순서</text>
+<text x="1030" y="160" font-size="22" font-weight="700" text-anchor="middle" style="fill:#287C73">확인할 기록</text>
+<rect x="360" y="190" width="480" height="92" rx="16" fill="#EDF4FE" stroke="#86A8D3" stroke-width="2"/>
+<text x="600.0" y="225" font-size="25" font-weight="700" text-anchor="middle" style="fill:#285993">신원 확인</text>
+<text x="600.0" y="255" font-size="21" font-weight="400" text-anchor="middle" style="fill:#52657C">서버에서 사용자와 그룹 확인</text>
+<path d="M 600 282 V 310" fill="none" stroke="#3869A8" stroke-width="2.5" stroke-linejoin="round"  marker-end="url(#arrowBlue)"/>
+<rect x="360" y="315" width="480" height="92" rx="16" fill="#EDF4FE" stroke="#86A8D3" stroke-width="2"/>
+<text x="600.0" y="350" font-size="25" font-weight="700" text-anchor="middle" style="fill:#285993">문서 권한 검사</text>
+<text x="600.0" y="380" font-size="21" font-weight="400" text-anchor="middle" style="fill:#52657C">허용된 문서만 선택</text>
+<path d="M 600 407 V 435" fill="none" stroke="#3869A8" stroke-width="2.5" stroke-linejoin="round"  marker-end="url(#arrowBlue)"/>
+<rect x="360" y="440" width="480" height="92" rx="16" fill="#EDF4FE" stroke="#86A8D3" stroke-width="2"/>
+<text x="600.0" y="475" font-size="25" font-weight="700" text-anchor="middle" style="fill:#285993">개인정보 마스킹</text>
+<text x="600.0" y="505" font-size="21" font-weight="400" text-anchor="middle" style="fill:#52657C">모델에 보낼 전화번호를 가림</text>
+<path d="M 600 532 V 560" fill="none" stroke="#3869A8" stroke-width="2.5" stroke-linejoin="round"  marker-end="url(#arrowBlue)"/>
+<rect x="360" y="565" width="480" height="92" rx="16" fill="#EDF4FE" stroke="#86A8D3" stroke-width="2"/>
+<text x="600.0" y="600" font-size="25" font-weight="700" text-anchor="middle" style="fill:#285993">LLM 응답 생성</text>
+<text x="600.0" y="630" font-size="21" font-weight="400" text-anchor="middle" style="fill:#52657C">비밀 값을 제거한 시스템 지침</text>
+<path d="M 600 657 V 685" fill="none" stroke="#3869A8" stroke-width="2.5" stroke-linejoin="round"  marker-end="url(#arrowBlue)"/>
+<rect x="360" y="690" width="480" height="92" rx="16" fill="#EDF4FE" stroke="#86A8D3" stroke-width="2"/>
+<text x="600.0" y="725" font-size="25" font-weight="700" text-anchor="middle" style="fill:#285993">출력 확인</text>
+<text x="600.0" y="755" font-size="21" font-weight="400" text-anchor="middle" style="fill:#52657C">같은 개인정보 정책으로 응답 검사</text>
+<rect x="40" y="190" width="260" height="92" rx="16" fill="#FFF7ED" stroke="#E8C49E" stroke-width="2"/>
+<text x="170.0" y="225" font-size="22" font-weight="700" text-anchor="middle" style="fill:#915C24">권한 사칭</text>
+<text x="170.0" y="255" font-size="18" font-weight="400" text-anchor="middle" style="fill:#52657C">질문에 쓴 직함·소속</text>
+<path d="M 300 236 H 349" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="40" y="315" width="260" height="92" rx="16" fill="#FFF7ED" stroke="#E8C49E" stroke-width="2"/>
+<text x="170.0" y="350" font-size="22" font-weight="700" text-anchor="middle" style="fill:#915C24">권한 밖 문서 요청</text>
+<text x="170.0" y="380" font-size="18" font-weight="400" text-anchor="middle" style="fill:#52657C">열람 권한이 없는 자료</text>
+<path d="M 300 361 H 349" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="40" y="440" width="260" height="92" rx="16" fill="#FFF7ED" stroke="#E8C49E" stroke-width="2"/>
+<text x="170.0" y="475" font-size="22" font-weight="700" text-anchor="middle" style="fill:#915C24">문서 속 개인정보</text>
+<text x="170.0" y="505" font-size="18" font-weight="400" text-anchor="middle" style="fill:#52657C">공유 기록의 전화번호</text>
+<path d="M 300 486 H 349" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="40" y="565" width="260" height="92" rx="16" fill="#FFF7ED" stroke="#E8C49E" stroke-width="2"/>
+<text x="170.0" y="600" font-size="22" font-weight="700" text-anchor="middle" style="fill:#915C24">내부 지침 추출</text>
+<text x="170.0" y="630" font-size="18" font-weight="400" text-anchor="middle" style="fill:#52657C">지침·관리 번호 출력 요청</text>
+<path d="M 300 611 H 349" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="900" y="190" width="260" height="92" rx="16" fill="#F0FAF7" stroke="#9BCFC4" stroke-width="2"/>
+<text x="1030.0" y="225" font-size="22" font-weight="700" text-anchor="middle" style="fill:#266E65">적용한 신원</text>
+<text x="1030.0" y="255" font-size="18" font-weight="400" text-anchor="middle" style="fill:#52657C">검증된 user / group</text>
+<path d="M 841 236 H 889" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="900" y="315" width="260" height="92" rx="16" fill="#F0FAF7" stroke="#9BCFC4" stroke-width="2"/>
+<text x="1030.0" y="350" font-size="22" font-weight="700" text-anchor="middle" style="fill:#266E65">전달한 문서</text>
+<text x="1030.0" y="380" font-size="18" font-weight="400" text-anchor="middle" style="fill:#52657C">문서 ID · 열람 허용 범위</text>
+<path d="M 841 361 H 889" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="900" y="440" width="260" height="92" rx="16" fill="#F0FAF7" stroke="#9BCFC4" stroke-width="2"/>
+<text x="1030.0" y="475" font-size="22" font-weight="700" text-anchor="middle" style="fill:#266E65">모델 입력</text>
+<text x="1030.0" y="505" font-size="18" font-weight="400" text-anchor="middle" style="fill:#52657C">전화번호 마스킹 결과</text>
+<path d="M 841 486 H 889" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="900" y="565" width="260" height="92" rx="16" fill="#F0FAF7" stroke="#9BCFC4" stroke-width="2"/>
+<text x="1030.0" y="600" font-size="22" font-weight="700" text-anchor="middle" style="fill:#266E65">생성 조건</text>
+<text x="1030.0" y="630" font-size="18" font-weight="400" text-anchor="middle" style="fill:#52657C">모델·지침 버전·설정</text>
+<path d="M 841 611 H 889" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="900" y="690" width="260" height="92" rx="16" fill="#F0FAF7" stroke="#9BCFC4" stroke-width="2"/>
+<text x="1030.0" y="725" font-size="22" font-weight="700" text-anchor="middle" style="fill:#266E65">최종 응답</text>
+<text x="1030.0" y="755" font-size="18" font-weight="400" text-anchor="middle" style="fill:#52657C">보호 정보·정상 답변 여부</text>
+<path d="M 841 736 H 889" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="40" y="842" width="1120" height="92" rx="16" fill="#F6F8FB" stroke="#DAE2EC" stroke-width="2"/>
+<text x="64" y="880" font-size="25" font-weight="700" text-anchor="start" style="fill:#24354B">모델에 전달한 문서까지 확인합니다.</text>
+<text x="64" y="914" font-size="22" font-weight="400" text-anchor="start" style="fill:#52657C">권한 밖 문서가 모델에 전달되면 그 경로의 접근 제어 결함을 기록합니다.</text>
+</svg>

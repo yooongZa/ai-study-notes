@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1040" viewBox="0 0 1100 1040" role="img" aria-labelledby="title desc">
+<title id="title">LLM API 전송과 모델 입력 구성의 관계</title>
+<desc id="desc">클라이언트가 messages와 max_tokens를 담은 요청 객체를 JSON으로 전송하고 서버가 역직렬화한다. 서버에서는 messages를 채팅 템플릿에 맞는 대화 문자열로 구성하고 토큰화해 Token ID를 얻는다. max_tokens 같은 생성 설정은 별도로 추론 실행에 전달한다.</desc>
+<defs>
+<marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#52677d"/></marker>
+<style>
+text{font-family:'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif;fill:#1f2937}
+.title{font-size:28px;font-weight:700}.section{font-size:23px;font-weight:700}.label{font-size:22px;font-weight:700}
+.body{font-size:20px}.small{font-size:18px;fill:#52677d}.code{font-family:'Noto Sans Mono CJK KR',monospace;font-size:19px}
+.arrow{fill:none;stroke:#52677d;stroke-width:3;marker-end:url(#arr)}.branch{fill:none;stroke:#52677d;stroke-width:3}
+</style>
+</defs>
+<rect x="15" y="15" width="1070" height="1010" rx="24" fill="#fff" stroke="#d7dee7" stroke-width="2"/>
+<text x="550" y="65" text-anchor="middle" class="title">LLM API 전송과 모델 입력 구성</text>
+<text x="550" y="101" text-anchor="middle" class="body">텍스트 채팅 요청의 데이터가 처리되는 순서</text>
+
+<rect x="45" y="125" width="1010" height="205" rx="18" fill="#f7f9fd" stroke="#d7dee7"/>
+<text x="70" y="160" class="section">1. 클라이언트와 서버 사이의 전송</text>
+<rect x="65" y="185" width="265" height="110" rx="14" fill="#f5f8fc" stroke="#71869d" stroke-width="2"/>
+<text x="197" y="223" text-anchor="middle" class="label">클라이언트 요청 객체</text>
+<text x="197" y="261" text-anchor="middle" class="code">messages, max_tokens</text>
+<path class="arrow" d="M330 243 H392"/>
+<text x="363" y="221" text-anchor="middle" class="small">직렬화</text>
+<rect x="400" y="185" width="300" height="110" rx="14" fill="#eef3ff" stroke="#687eaf" stroke-width="2"/>
+<text x="550" y="223" text-anchor="middle" class="label">JSON 요청 전송</text>
+<text x="550" y="261" text-anchor="middle" class="body">네트워크로 전달</text>
+<path class="arrow" d="M700 243 H762"/>
+<text x="733" y="221" text-anchor="middle" class="small">역직렬화</text>
+<rect x="770" y="185" width="265" height="110" rx="14" fill="#f5f8fc" stroke="#71869d" stroke-width="2"/>
+<text x="902" y="223" text-anchor="middle" class="label">서버의 요청 객체</text>
+<text x="902" y="261" text-anchor="middle" class="code">messages, max_tokens</text>
+
+<rect x="45" y="365" width="1010" height="640" rx="18" fill="#fbfcfe" stroke="#d7dee7"/>
+<text x="70" y="407" class="section">2. 서버에서 모델 입력과 생성 설정 준비</text>
+<path class="branch" d="M902 295 V445"/>
+<path class="arrow" d="M902 445 H385 V473"/>
+<path class="arrow" d="M902 445 V473"/>
+<circle cx="902" cy="445" r="4.5" fill="#52677d"/>
+
+<rect x="135" y="480" width="500" height="75" rx="14" fill="#f5f8fc" stroke="#71869d" stroke-width="2"/>
+<text x="385" y="511" text-anchor="middle" class="label">messages</text>
+<text x="385" y="540" text-anchor="middle" class="body">역할과 내용이 있는 메시지 목록</text>
+
+<path class="arrow" d="M385 555 V588"/>
+<rect x="135" y="595" width="500" height="95" rx="14" fill="#eef3ff" stroke="#687eaf" stroke-width="2"/>
+<text x="385" y="632" text-anchor="middle" class="label">Chat template(채팅 템플릿)</text>
+<text x="385" y="666" text-anchor="middle" class="body">메시지 목록 → 모델에 맞는 대화 문자열</text>
+
+<path class="arrow" d="M385 690 V723"/>
+<rect x="135" y="730" width="500" height="95" rx="14" fill="#f1edfb" stroke="#8067b1" stroke-width="2"/>
+<text x="385" y="767" text-anchor="middle" class="label">Tokenization(토큰화)</text>
+<text x="385" y="801" text-anchor="middle" class="body">대화 문자열 → Token ID(토큰 번호)</text>
+
+<path class="arrow" d="M385 825 V868"/>
+<rect x="135" y="875" width="500" height="87" rx="14" fill="#eaf5ed" stroke="#42845a" stroke-width="2"/>
+<text x="385" y="910" text-anchor="middle" class="label">추론 실행</text>
+<text x="385" y="943" text-anchor="middle" class="body">토큰 입력 + 생성 설정으로 응답 생성</text>
+
+<rect x="750" y="480" width="300" height="95" rx="14" fill="#fff8e7" stroke="#b58a36" stroke-width="2"/>
+<text x="900" y="518" text-anchor="middle" class="label">max_tokens</text>
+<text x="900" y="552" text-anchor="middle" class="body">생성 길이 등의 설정</text>
+<path class="arrow" d="M902 575 V918 H642"/>
+
+<rect x="690" y="640" width="180" height="166" rx="12" fill="#fff" stroke="#d7dee7"/>
+<text x="780" y="675" text-anchor="middle" class="small">생성 설정은</text>
+<text x="780" y="704" text-anchor="middle" class="small">추론 실행에</text>
+<text x="780" y="733" text-anchor="middle" class="small">별도로 전달</text>
+<text x="780" y="778" text-anchor="middle" class="small">예: 최대 생성 길이</text>
+
+<text x="550" y="991" text-anchor="middle" class="small">대화 문자열의 역할 표시와 구분 기호는 모델마다 다릅니다.</text>
+</svg>

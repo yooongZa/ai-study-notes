@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660" role="img" aria-labelledby="title desc">
+<title id="title">JSON 직렬화와 역직렬화</title>
+<desc id="desc">question이 안녕이고 max_tokens가 100인 Python 딕셔너리를 json.dumps로 JSON 문자열로 직렬화하고, json.loads로 다시 딕셔너리로 복원한다. JSON 문자열은 파일 저장과 네트워크 전송에 사용하며 전송 과정에서는 보통 UTF-8 인코딩과 디코딩을 거친다.</desc>
+<defs>
+<marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#52677d"/></marker>
+<style>
+text{font-family:'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif;fill:#1f2937}
+.title{font-size:28px;font-weight:700}.label{font-size:23px;font-weight:700}.body{font-size:20px}.small{font-size:18px;fill:#52677d}
+.code{font-family:'Noto Sans Mono CJK KR',monospace;font-size:18px}
+.arrow{fill:none;stroke:#52677d;stroke-width:3;marker-end:url(#arr)}
+</style>
+</defs>
+<rect x="15" y="15" width="1070" height="630" rx="24" fill="#fff" stroke="#d7dee7" stroke-width="2"/>
+<text x="550" y="67" text-anchor="middle" class="title">직렬화와 역직렬화: 저장·전송할 표현으로 바꾸기</text>
+<text x="550" y="105" text-anchor="middle" class="body">같은 질문과 설정을 데이터 구조와 JSON 문자열로 표현합니다.</text>
+
+<rect x="40" y="165" width="290" height="295" rx="16" fill="#f5f8fc" stroke="#71869d" stroke-width="2"/>
+<text x="185" y="205" text-anchor="middle" class="label">Python 딕셔너리</text>
+<text x="185" y="237" text-anchor="middle" class="small">프로그램에서 사용하는 구조</text>
+<rect x="58" y="266" width="254" height="65" rx="8" fill="#fff" stroke="#d7dee7"/>
+<text x="74" y="291" class="code">question</text>
+<text x="291" y="314" text-anchor="end" class="body">"안녕"</text>
+<rect x="58" y="345" width="254" height="65" rx="8" fill="#fff" stroke="#d7dee7"/>
+<text x="74" y="371" class="code">max_tokens</text>
+<text x="291" y="394" text-anchor="end" class="body">100</text>
+<text x="185" y="439" text-anchor="middle" class="small">항목별로 값에 접근</text>
+
+<path class="arrow" d="M330 322 H398"/>
+<text x="367" y="297" text-anchor="middle" class="small">직렬화</text>
+
+<rect x="405" y="165" width="290" height="295" rx="16" fill="#eef3ff" stroke="#687eaf" stroke-width="2"/>
+<text x="550" y="205" text-anchor="middle" class="label">JSON 문자열</text>
+<text x="550" y="237" text-anchor="middle" class="code">json.dumps()의 출력</text>
+<rect x="423" y="266" width="254" height="144" rx="8" fill="#fff" stroke="#d7dee7"/>
+<text x="439" y="295" class="code">{</text>
+<text x="450" y="326" class="code">"question": "안녕",</text>
+<text x="450" y="357" class="code">"max_tokens": 100</text>
+<text x="439" y="388" class="code">}</text>
+<text x="550" y="439" text-anchor="middle" class="small">정해진 문법으로 표현한 텍스트</text>
+
+<path class="arrow" d="M695 322 H763"/>
+<text x="732" y="297" text-anchor="middle" class="small">역직렬화</text>
+
+<rect x="770" y="165" width="290" height="295" rx="16" fill="#eaf5ed" stroke="#42845a" stroke-width="2"/>
+<text x="915" y="205" text-anchor="middle" class="label">Python 딕셔너리</text>
+<text x="915" y="237" text-anchor="middle" class="code">json.loads()의 결과</text>
+<rect x="788" y="266" width="254" height="65" rx="8" fill="#fff" stroke="#cdded1"/>
+<text x="804" y="291" class="code">question</text>
+<text x="1021" y="314" text-anchor="end" class="body">"안녕"</text>
+<rect x="788" y="345" width="254" height="65" rx="8" fill="#fff" stroke="#cdded1"/>
+<text x="804" y="371" class="code">max_tokens</text>
+<text x="1021" y="394" text-anchor="end" class="body">100</text>
+<text x="915" y="439" text-anchor="middle" class="small">항목별로 값에 다시 접근</text>
+
+<path d="M550 460 V493" stroke="#687eaf" stroke-width="2.5" fill="none"/>
+<rect x="45" y="495" width="1010" height="112" rx="14" fill="#f7f9fd" stroke="#d7dee7"/>
+<text x="550" y="538" text-anchor="middle" class="label">JSON 문자열을 파일에 저장하거나 네트워크로 보냅니다.</text>
+<text x="550" y="575" text-anchor="middle" class="small">전송할 때는 보통 UTF-8 바이트로 인코딩하고, 받은 뒤 문자열로 디코딩합니다.</text>
+</svg>

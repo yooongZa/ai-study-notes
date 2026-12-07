@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+<title id="title">자료 접근부터 실행·출력까지 방어를 연결합니다</title>
+<desc id="desc">인증과 입력 검사 뒤 권한이 허용된 문서를 검색하고 자료의 출처를 표시합니다. 모델 출력은 답변 검사와 도구 실행 검사로 갈라집니다. 화면과 도구의 외부 연결을 각각 제한하며, 도구 결과는 다시 자료 검사 후 모델에 전달합니다.</desc>
+<defs>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#245FDA"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#087F75"/></marker>
+<marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#B54449"/></marker>
+<marker id="arrow-muted" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#52647B"/></marker>
+<marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#996415"/></marker>
+</defs>
+<style>text { font-family: "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }</style>
+<rect x="1" y="1" width="1198" height="838" rx="22" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+<text x="44" y="51" font-size="30" font-weight="700" fill="#15263E" text-anchor="start" dominant-baseline="middle">자료 접근부터 실행·출력까지 방어를 연결합니다</text>
+<text x="44" y="91" font-size="18" font-weight="400" fill="#52647B" text-anchor="start" dominant-baseline="middle">문서 권한은 모델 입력 전에, 도구 권한은 실행 전에 확인합니다.</text>
+<path d="M 295 205 L 332 205" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<path d="M 580 205 L 617 205" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<path d="M 865 205 L 902 205" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="50" y="150" width="245" height="110" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="172.5" y="179.0" font-size="22" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">신원·입력 검사</text>
+<text x="172.5" y="210.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">로그인 정보</text>
+<text x="172.5" y="236.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">요청 내용 확인</text>
+<rect x="335" y="150" width="245" height="110" rx="14" fill="#E9F6F3" stroke="#087F75" stroke-width="1.6"/>
+<text x="457.5" y="179.0" font-size="22" font-weight="700" fill="#087F75" text-anchor="middle" dominant-baseline="middle">문서 권한 필터</text>
+<text x="457.5" y="210.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">허용된 문서에서</text>
+<text x="457.5" y="236.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">검색</text>
+<rect x="620" y="150" width="245" height="110" rx="14" fill="#E9F6F3" stroke="#087F75" stroke-width="1.6"/>
+<text x="742.5" y="179.0" font-size="21" font-weight="700" fill="#087F75" text-anchor="middle" dominant-baseline="middle">자료 검사·출처 표시</text>
+<text x="742.5" y="210.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">외부 자료의</text>
+<text x="742.5" y="236.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">범위와 용도 구분</text>
+<rect x="905" y="150" width="245" height="110" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="1027.5" y="179.0" font-size="22" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">모델 응답 생성</text>
+<text x="1027.5" y="210.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">답변과 도구 호출</text>
+<text x="1027.5" y="236.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">제안</text>
+<rect x="50" y="348" width="530" height="358" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<rect x="620" y="348" width="530" height="358" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M 1110 580 L 1180 580 L 1180 122 L 742 122 L 742 150" fill="none" stroke="#087F75" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-teal)" stroke-dasharray="7 6"/>
+<path d="M 1027 260 L 1027 312 L 315 312 L 315 414" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<path d="M 1027 312 L 885 312 L 885 414" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<text x="76" y="379" font-size="23" font-weight="700" fill="#245FDA" text-anchor="start" dominant-baseline="middle">답변 경로</text>
+<text x="646" y="379" font-size="23" font-weight="700" fill="#087F75" text-anchor="start" dominant-baseline="middle">도구 경로</text>
+<rect x="90" y="416" width="450" height="87" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="315.0" y="446.5" font-size="23" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">출력 검사</text>
+<text x="315.0" y="477.5" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">보호 정보·외부 주소 확인</text>
+<rect x="660" y="416" width="450" height="87" rx="14" fill="#E9F6F3" stroke="#087F75" stroke-width="1.6"/>
+<text x="885.0" y="446.5" font-size="23" font-weight="700" fill="#087F75" text-anchor="middle" dominant-baseline="middle">도구·인자·권한 검사</text>
+<text x="885.0" y="477.5" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">필요한 작업은 승인 확인</text>
+<path d="M 315 504 L 315 540" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<path d="M 885 504 L 885 540" fill="none" stroke="#087F75" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="90" y="543" width="450" height="87" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="315.0" y="573.5" font-size="23" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">화면 표시</text>
+<text x="315.0" y="604.5" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">외부 이미지·미리보기 연결 제한</text>
+<rect x="660" y="543" width="450" height="87" rx="14" fill="#E9F6F3" stroke="#087F75" stroke-width="1.6"/>
+<text x="885.0" y="573.5" font-size="23" font-weight="700" fill="#087F75" text-anchor="middle" dominant-baseline="middle">허용된 도구 실행</text>
+<text x="885.0" y="604.5" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">서버의 외부 연결 제한</text>
+<text x="315" y="668" font-size="19" font-weight="400" fill="#52647B" text-anchor="middle" dominant-baseline="middle">브라우저의 통신도 확인</text>
+<text x="885" y="668" font-size="19" font-weight="400" fill="#087F75" text-anchor="middle" dominant-baseline="middle">도구 결과 → 검사 후 모델에 전달</text>
+<rect x="50" y="738" width="1100" height="65" rx="14" fill="#EDF3FF" stroke="#CBD5E1" stroke-width="1.6"/>
+<text x="600" y="770" font-size="21" font-weight="700" fill="#15263E" text-anchor="middle" dominant-baseline="middle">차단된 요청은 해당 단계에서 종료 · 화면과 도구의 외부 연결을 각각 제한</text>
+</svg>

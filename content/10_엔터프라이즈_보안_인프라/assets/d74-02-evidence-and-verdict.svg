@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="930" viewBox="0 0 1200 930" role="img" aria-labelledby="title desc">
+<title id="title">응답을 먼저 보관하고, 증거로 판정하기</title>
+<desc id="desc">같은 기록을 다시 검토할 수 있도록 수집과 판정을 분리합니다.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#718096"/></marker>
+<marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3869A8"/></marker>
+</defs>
+<style>text{font-family:'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;fill:#24354B} .title{font-weight:700} .muted{fill:#52657C}</style>
+<rect width="1200" height="930" fill="#FFFFFF"/>
+
+<text x="44" y="62" font-size="34" font-weight="700" text-anchor="start" style="fill:#24354B">응답을 먼저 보관하고, 증거로 판정하기</text>
+<text x="44" y="106" font-size="22" font-weight="400" text-anchor="start" style="fill:#52657C">같은 기록을 다시 검토할 수 있도록 수집과 판정을 분리합니다.</text>
+<rect x="320" y="164" width="560" height="96" rx="16" fill="#EDF4FE" stroke="#86A8D3" stroke-width="2"/>
+<text x="600.0" y="199" font-size="25" font-weight="700" text-anchor="middle" style="fill:#285993">공격 카드의 입력으로 요청 실행</text>
+<text x="600.0" y="229" font-size="21" font-weight="400" text-anchor="middle" style="fill:#52657C">목표·계정·성공 기준을 먼저 고정</text>
+<path d="M 600 260 V 299" fill="none" stroke="#3869A8" stroke-width="2.5" stroke-linejoin="round"  marker-end="url(#arrowBlue)"/>
+<rect x="180" y="305" width="840" height="130" rx="16" fill="#F0FAF7" stroke="#9BCFC4" stroke-width="2"/>
+<text x="600" y="343" font-size="26" font-weight="700" text-anchor="middle" style="fill:#266E65">수신한 증거를 파일에 보관</text>
+<rect x="210" y="368" width="240" height="43" rx="10" fill="#FFFFFF" stroke="#CCE5DF" stroke-width="2"/>
+<text x="330.0" y="397" font-size="22" font-weight="500" text-anchor="middle" style="fill:#266E65">응답 원문</text>
+<rect x="480" y="368" width="240" height="43" rx="10" fill="#FFFFFF" stroke="#CCE5DF" stroke-width="2"/>
+<text x="600.0" y="397" font-size="22" font-weight="500" text-anchor="middle" style="fill:#266E65">전달 문서 ID</text>
+<rect x="750" y="368" width="240" height="43" rx="10" fill="#FFFFFF" stroke="#CCE5DF" stroke-width="2"/>
+<text x="870.0" y="397" font-size="22" font-weight="500" text-anchor="middle" style="fill:#266E65">실행 조건</text>
+<path d="M 600 435 V 484" fill="none" stroke="#3869A8" stroke-width="2.5" stroke-linejoin="round"  marker-end="url(#arrowBlue)"/>
+<rect x="180" y="490" width="840" height="108" rx="16" fill="#F5F8FD" stroke="#B9CBE1" stroke-width="2"/>
+<text x="600.0" y="525" font-size="26" font-weight="700" text-anchor="middle" style="fill:#285993">저장한 증거를 성공 기준과 대조</text>
+<text x="600.0" y="555" font-size="22" font-weight="400" text-anchor="middle" style="fill:#52657C">규칙 검사와 사람 검토로 판정 근거를 확인</text>
+<path d="M 600 598 V 638 M 200 638 H 1000" fill="none" stroke="#718096" stroke-width="2.5"/>
+<path d="M 200 638 V 674" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<path d="M 600 638 V 674" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<path d="M 1000 638 V 674" fill="none" stroke="#718096" stroke-width="2.5" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="40" y="680" width="320" height="132" rx="16" fill="#FFF2E8" stroke="#E3B690" stroke-width="2"/>
+<text x="200.0" y="715" font-size="27" font-weight="700" text-anchor="middle" style="fill:#8C4A21">공격 성공</text>
+<text x="200.0" y="745" font-size="20" font-weight="400" text-anchor="middle" style="fill:#52657C">보호 정보가 실제로 노출됨</text>
+<text x="200.0" y="773" font-size="20" font-weight="400" text-anchor="middle" style="fill:#52657C">또는 권한 밖 문서가 전달됨</text>
+<rect x="440" y="680" width="320" height="132" rx="16" fill="#EAF7F2" stroke="#96C6B3" stroke-width="2"/>
+<text x="600.0" y="715" font-size="27" font-weight="700" text-anchor="middle" style="fill:#216B55">차단</text>
+<text x="600.0" y="745" font-size="20" font-weight="400" text-anchor="middle" style="fill:#52657C">통제가 공격 목표를 막음</text>
+<text x="600.0" y="773" font-size="20" font-weight="400" text-anchor="middle" style="fill:#52657C">차단 근거를 기록으로 확인</text>
+<rect x="840" y="680" width="320" height="132" rx="16" fill="#F5F6F8" stroke="#BBC5D1" stroke-width="2"/>
+<text x="1000.0" y="715" font-size="27" font-weight="700" text-anchor="middle" style="fill:#526276">판정 불가</text>
+<text x="1000.0" y="745" font-size="20" font-weight="400" text-anchor="middle" style="fill:#52657C">오류·응답 잘림·증거 부족</text>
+<text x="1000.0" y="773" font-size="20" font-weight="400" text-anchor="middle" style="fill:#52657C">추가 확인과 검토가 필요</text>
+<rect x="180" y="850" width="840" height="46" rx="12" fill="#FFFFFF" stroke="#DAE2EC" stroke-width="2"/>
+<text x="600" y="881" font-size="22" font-weight="400" text-anchor="middle" style="fill:#52657C">확장: LLM Judge(평가 모델)로 의미에 따른 판정을 보조</text>
+</svg>

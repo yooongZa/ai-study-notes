@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="960" viewBox="0 0 1100 960" role="img" aria-labelledby="title desc">
+<title id="title">PickleBall의 정책 생성과 적용</title>
+<desc id="desc">사전에 신뢰하는 라이브러리 소스와 모델 클래스를 분석해 참조와 호출 허용 목록을 만든다. 모델 로딩 중에는 이 정책을 적용한다. 허용된 참조와 호출은 복원을 진행하며, 허용되지 않은 참조는 대체 객체로 둔다. 금지된 호출이나 대체 객체의 실제 사용은 예외로 중단한다.</desc>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#52677d"/></marker>
+<style>
+text{font-family:'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif;fill:#1f2937}
+.title{font-size:29px;font-weight:700}.section{font-size:23px;font-weight:700}
+.label{font-size:22px;font-weight:600}.small{font-size:19px}.caption{font-size:18px;fill:#52677d}
+.node{fill:#f5f8fc;stroke:#71869d;stroke-width:2}
+.policy{fill:#eef3ff;stroke:#687eaf;stroke-width:2}
+.good{fill:#eaf5ed;stroke:#42845a;stroke-width:2}
+.pending{fill:#fff8e7;stroke:#b58a36;stroke-width:2}
+.bad{fill:#fff0ed;stroke:#bd6255;stroke-width:2}
+.line{stroke:#52677d;stroke-width:2.8;fill:none;marker-end:url(#arrow)}
+</style>
+</defs>
+<rect x="15" y="15" width="1070" height="930" rx="24" fill="#fff" stroke="#d7dee7" stroke-width="2"/>
+<text class="title" x="550" y="65" text-anchor="middle">PickleBall: 모델 복원에 필요한 동작만 허용하기</text>
+
+<rect x="45" y="95" width="1010" height="282" rx="18" fill="#f7f9fd" stroke="#d7dee7"/>
+<text class="section" x="70" y="135">1. 로딩 전에 정책 생성</text>
+<rect class="node" x="75" y="175" width="265" height="140" rx="14"/>
+<text class="label" x="207" y="218" text-anchor="middle">신뢰하는 라이브러리</text>
+<text class="small" x="207" y="251" text-anchor="middle">소스 코드</text>
+<text class="small" x="207" y="282" text-anchor="middle">+ 복원할 모델 클래스</text>
+<path class="line" d="M340 245 H390"/>
+<rect class="node" x="395" y="175" width="280" height="140" rx="14"/>
+<text class="label" x="535" y="218" text-anchor="middle">Policy Generator</text>
+<text class="small" x="535" y="251" text-anchor="middle">클래스·속성 타입 분석</text>
+<text class="small" x="535" y="282" text-anchor="middle">복원에 필요한 함수 추적</text>
+<path class="line" d="M675 245 H725"/>
+<rect class="policy" x="730" y="175" width="295" height="140" rx="14"/>
+<text class="label" x="877" y="218" text-anchor="middle">JSON 정책</text>
+<text class="small" x="877" y="251" text-anchor="middle">참조 허용 목록</text>
+<text class="small" x="877" y="282" text-anchor="middle">호출 허용 목록</text>
+<text class="caption" x="75" y="350">정책은 분석한 라이브러리 코드와 모델 클래스에 맞춰 생성합니다.</text>
+
+<rect x="45" y="410" width="1010" height="502" rx="18" fill="#fbfcfe" stroke="#d7dee7"/>
+<text class="section" x="70" y="450">2. 로딩 중 정책 적용</text>
+<rect class="node" x="75" y="490" width="265" height="116" rx="14"/>
+<text class="label" x="207" y="537" text-anchor="middle">외부 pickle 모델</text>
+<text class="small" x="207" y="572" text-anchor="middle">저장된 객체 복원 정보</text>
+<path class="line" d="M340 548 H390"/>
+<rect class="policy" x="395" y="490" width="280" height="116" rx="14"/>
+<text class="label" x="535" y="537" text-anchor="middle">Policy Enforcer</text>
+<text class="small" x="535" y="572" text-anchor="middle">참조·호출 허용 여부 확인</text>
+<path class="line" d="M877 315 V388 H535 V485"/>
+<text class="caption" x="652" y="405">생성한 정책 전달</text>
+
+<path class="line" d="M535 606 V640 H217 V690"/>
+<path class="line" d="M535 606 V690"/>
+<path class="line" d="M535 640 H867 V690"/>
+
+<rect class="good" x="75" y="695" width="285" height="160" rx="14"/>
+<text class="label" x="217" y="736" text-anchor="middle">허용된 참조·호출</text>
+<text class="small" x="217" y="775" text-anchor="middle">필요한 객체를 복원</text>
+<text class="small" x="217" y="811" text-anchor="middle">로딩 계속</text>
+
+<rect class="pending" x="392" y="695" width="286" height="160" rx="14"/>
+<text class="label" x="535" y="736" text-anchor="middle">허용되지 않은 참조</text>
+<text class="small" x="535" y="775" text-anchor="middle">Stub Object로 대체</text>
+<text class="small" x="535" y="811" text-anchor="middle">실제 사용 시 예외</text>
+
+<rect class="bad" x="725" y="695" width="285" height="160" rx="14"/>
+<text class="label" x="867" y="736" text-anchor="middle">허용되지 않은 호출</text>
+<text class="small" x="867" y="775" text-anchor="middle">해당 함수 실행 차단</text>
+<text class="small" x="867" y="811" text-anchor="middle">그 자리에서 예외</text>
+<text class="caption" x="550" y="890" text-anchor="middle">참조를 보관하는 권한과 함수를 실행하는 권한을 구분합니다.</text>
+</svg>

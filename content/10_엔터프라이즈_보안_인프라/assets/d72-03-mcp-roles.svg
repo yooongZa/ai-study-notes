@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">MCP에서 누가 선택하고, 누가 실행하나요?</title>
+<desc id="desc">호스트 안에서 모델 호출, 실행 정책 검사, MCP 클라이언트가 협력합니다. MCP 서버는 인자와 권한을 확인한 뒤 업무 코드를 실행하도록 구현합니다. 도구 목록 조회와 실제 도구 호출은 별도 단계입니다.</desc>
+<defs>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#245FDA"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#087F75"/></marker>
+<marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#B54449"/></marker>
+<marker id="arrow-muted" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#52647B"/></marker>
+<marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#996415"/></marker>
+</defs>
+<style>text { font-family: "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }</style>
+<rect x="1" y="1" width="1198" height="848" rx="22" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+<text x="44" y="51" font-size="30" font-weight="700" fill="#15263E" text-anchor="start" dominant-baseline="middle">MCP에서 누가 선택하고, 누가 실행하나요?</text>
+<text x="44" y="91" font-size="18" font-weight="400" fill="#52647B" text-anchor="start" dominant-baseline="middle">모델은 호출을 제안하고, 클라이언트는 메시지를 전달하며, 서버가 업무 코드를 실행합니다.</text>
+<rect x="40" y="132" width="700" height="275" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<rect x="805" y="132" width="350" height="275" rx="14" fill="#E9F6F3" stroke="#087F75" stroke-width="1.6"/>
+<text x="66" y="170" font-size="24" font-weight="700" fill="#245FDA" text-anchor="start" dominant-baseline="middle">AI 애플리케이션 · 호스트</text>
+<text x="830" y="170" font-size="24" font-weight="700" fill="#087F75" text-anchor="start" dominant-baseline="middle">MCP 서버</text>
+<path d="M 250 278 L 297 278" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<path d="M 480 278 L 527 278" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<path d="M 710 278 L 829 278" fill="none" stroke="#087F75" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="773" y="244" font-size="15" font-weight="400" fill="#087F75" text-anchor="middle" dominant-baseline="middle">도구 호출</text>
+<rect x="70" y="225" width="180" height="108" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="160.0" y="253.0" font-size="22" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">모델 호출</text>
+<text x="160.0" y="284.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">도구와</text>
+<text x="160.0" y="310.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">인자 제안</text>
+<rect x="300" y="225" width="180" height="108" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="390.0" y="253.0" font-size="21" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">실행 정책 검사</text>
+<text x="390.0" y="284.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">허용된</text>
+<text x="390.0" y="310.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">요청인지 확인</text>
+<rect x="530" y="225" width="180" height="108" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="620.0" y="253.0" font-size="19" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">MCP 클라이언트</text>
+<text x="620.0" y="284.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">메시지</text>
+<text x="620.0" y="310.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">송수신</text>
+<text x="390" y="374" font-size="18" font-weight="400" fill="#52647B" text-anchor="middle" dominant-baseline="middle">모델 호출은 로컬 모델·원격 API 모두 가능</text>
+<rect x="832" y="226" width="296" height="73" rx="14" fill="#E9F6F3" stroke="#087F75" stroke-width="1.6"/>
+<text x="980.0" y="262.5" font-size="22" font-weight="700" fill="#087F75" text-anchor="middle" dominant-baseline="middle">인자·권한 검사</text>
+<path d="M 980 299 L 980 323" fill="none" stroke="#087F75" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="832" y="326" width="296" height="58" rx="14" fill="#E9F6F3" stroke="#087F75" stroke-width="1.6"/>
+<text x="980.0" y="355.0" font-size="22" font-weight="700" fill="#087F75" text-anchor="middle" dominant-baseline="middle">업무 코드 실행</text>
+<rect x="40" y="440" width="1115" height="330" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<text x="66" y="475" font-size="23" font-weight="700" fill="#15263E" text-anchor="start" dominant-baseline="middle">도구 확인 → 모델의 선택·앱의 검사 → 도구 호출</text>
+<text x="188" y="517" font-size="20" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">클라이언트</text>
+<text x="1009" y="517" font-size="20" font-weight="700" fill="#087F75" text-anchor="middle" dominant-baseline="middle">서버</text>
+<path d="M188 541 V744 M1009 541 V744" stroke="#CBD5E1" stroke-width="2"/>
+<path d="M 197 550 L 998 550" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<text x="600" y="535" font-size="19" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">① tools/list</text>
+<path d="M 999 590 L 198 590" fill="none" stroke="#087F75" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="600" y="575" font-size="18" font-weight="400" fill="#087F75" text-anchor="middle" dominant-baseline="middle">이름·설명·입력 형식</text>
+<rect x="330" y="609" width="540" height="36" rx="8" fill="#EDF3FF" stroke="#CBD5E1" stroke-width="1.6"/>
+<text x="600" y="627" font-size="18" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">모델의 도구 선택 → 호스트의 실행 정책 검사</text>
+<path d="M 197 681 L 998 681" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<text x="600" y="665" font-size="19" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">② tools/call · 도구 이름과 인자</text>
+<path d="M 999 725 L 198 725" fill="none" stroke="#087F75" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="600" y="709" font-size="18" font-weight="400" fill="#087F75" text-anchor="middle" dominant-baseline="middle">서버의 권한 검사·처리 후 결과 반환</text>
+<text x="600" y="809" font-size="21" font-weight="700" fill="#15263E" text-anchor="middle" dominant-baseline="middle">서버 구현에 권한 검사를 포함하고, 반환 내용은 외부 자료로 확인합니다.</text>
+</svg>

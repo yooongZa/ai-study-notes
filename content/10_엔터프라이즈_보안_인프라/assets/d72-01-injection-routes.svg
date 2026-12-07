@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">직접·간접 인젝션은 어디서 들어올까요?</title>
+<desc id="desc">직접 인젝션은 공격자가 보낸 질문에서 모델 입력으로 들어옵니다. 간접 인젝션은 정상 사용자의 질문을 처리하면서 공격자가 바꾼 자료를 읽는 경로로 들어옵니다. 공격 성공은 별도 증거로 판정합니다.</desc>
+<defs>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#245FDA"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#087F75"/></marker>
+<marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#B54449"/></marker>
+<marker id="arrow-muted" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#52647B"/></marker>
+<marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#996415"/></marker>
+</defs>
+<style>text { font-family: "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }</style>
+<rect x="1" y="1" width="1198" height="758" rx="22" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+<text x="44" y="51" font-size="30" font-weight="700" fill="#15263E" text-anchor="start" dominant-baseline="middle">직접·간접 인젝션은 어디서 들어올까요?</text>
+<text x="44" y="91" font-size="18" font-weight="400" fill="#52647B" text-anchor="start" dominant-baseline="middle">질문과 참고 자료의 출처를 나누면, 공격이 들어온 위치를 확인할 수 있습니다.</text>
+<rect x="40" y="125" width="1120" height="215" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<text x="66" y="160" font-size="24" font-weight="700" fill="#B54449" text-anchor="start" dominant-baseline="middle">직접 인젝션</text>
+<text x="1118" y="160" font-size="18" font-weight="400" fill="#52647B" text-anchor="end" dominant-baseline="middle">공격 지시가 질문에 포함됨</text>
+<path d="M 340 258 L 443 258" fill="none" stroke="#B54449" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+<path d="M 715 258 L 832 258" fill="none" stroke="#B54449" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-red)" stroke-dasharray="7 6"/>
+<text x="775" y="219" font-size="16" font-weight="400" fill="#B54449" text-anchor="middle" dominant-baseline="middle">지시를 따르면</text>
+<rect x="70" y="210" width="270" height="96" rx="14" fill="#FFF0F0" stroke="#B54449" stroke-width="1.6"/>
+<text x="205.0" y="245.0" font-size="23" font-weight="700" fill="#B54449" text-anchor="middle" dominant-baseline="middle">공격자가 보낸 질문</text>
+<text x="205.0" y="276.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">질문 안에 공격 지시</text>
+<rect x="445" y="210" width="270" height="96" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="580.0" y="245.0" font-size="23" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">모델 입력</text>
+<text x="580.0" y="276.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">운영 지침 + 사용자 요청</text>
+<rect x="835" y="210" width="280" height="96" rx="14" fill="#FFF0F0" stroke="#B54449" stroke-width="1.6"/>
+<text x="975.0" y="245.0" font-size="23" font-weight="700" fill="#B54449" text-anchor="middle" dominant-baseline="middle">응답·도구 호출 변화</text>
+<text x="975.0" y="276.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">답변 왜곡·도구 오용 등</text>
+<rect x="40" y="365" width="1120" height="310" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<text x="66" y="399" font-size="24" font-weight="700" fill="#245FDA" text-anchor="start" dominant-baseline="middle">간접 인젝션</text>
+<text x="1118" y="399" font-size="18" font-weight="400" fill="#52647B" text-anchor="end" dominant-baseline="middle">공격 지시가 자료에 포함됨</text>
+<path d="M 340 483 L 443 483" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<path d="M 715 483 L 832 483" fill="none" stroke="#245FDA" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<path d="M 340 604 L 580 604 L 580 533" fill="none" stroke="#B54449" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+<text x="732" y="604" font-size="18" font-weight="400" fill="#B54449" text-anchor="middle" dominant-baseline="middle">문서·도구 설명·응답</text>
+<rect x="70" y="435" width="270" height="96" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="205.0" y="470.0" font-size="23" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">정상 사용자의 질문</text>
+<text x="205.0" y="501.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">평소의 업무 요청</text>
+<rect x="445" y="435" width="270" height="96" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="580.0" y="470.0" font-size="23" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">자료 검색·읽기</text>
+<text x="580.0" y="501.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">질문과 관련된 자료 선택</text>
+<rect x="835" y="435" width="280" height="96" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="975.0" y="470.0" font-size="23" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">모델 입력</text>
+<text x="975.0" y="501.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">사용자 요청 + 참고 자료</text>
+<rect x="70" y="560" width="270" height="88" rx="14" fill="#FFF0F0" stroke="#B54449" stroke-width="1.6"/>
+<text x="205.0" y="591.0" font-size="23" font-weight="700" fill="#B54449" text-anchor="middle" dominant-baseline="middle">공격자가 바꾼 자료</text>
+<text x="205.0" y="622.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">공격 지시 포함</text>
+<text x="600" y="716" font-size="21" font-weight="700" fill="#15263E" text-anchor="middle" dominant-baseline="middle">검사할 입력: 사용자 질문 · 검색 문서 · 도구 설명 · 도구 실행 결과</text>
+</svg>

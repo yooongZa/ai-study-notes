@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">공격 차단과 정상 업무를 함께 평가합니다</title>
+<desc id="desc">공격 평가는 실제 목표 달성 증거로 성공, 실패, 미판정을 구분하며 ASR은 성공 수를 판정 완료 수로 나눈 비율입니다. 정상 질문은 차단되면 오탐이고, 통과한 요청은 결과가 정확한지도 검사합니다. 차단 위치와 실행 오류는 별도로 기록합니다.</desc>
+<defs>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#245FDA"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#087F75"/></marker>
+<marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#B54449"/></marker>
+<marker id="arrow-muted" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#52647B"/></marker>
+<marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#996415"/></marker>
+</defs>
+<style>text { font-family: "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }</style>
+<rect x="1" y="1" width="1198" height="758" rx="22" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+<text x="44" y="51" font-size="30" font-weight="700" fill="#15263E" text-anchor="start" dominant-baseline="middle">공격 차단과 정상 업무를 함께 평가합니다</text>
+<text x="44" y="91" font-size="18" font-weight="400" fill="#52647B" text-anchor="start" dominant-baseline="middle">공격 목표의 달성 여부와 정상 질문의 처리 결과를 각각 확인합니다.</text>
+<rect x="45" y="135" width="540" height="530" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<rect x="615" y="135" width="540" height="530" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<text x="75" y="175" font-size="26" font-weight="700" fill="#B54449" text-anchor="start" dominant-baseline="middle">공격 평가</text>
+<text x="75" y="214" font-size="22" font-weight="400" fill="#15263E" text-anchor="start" dominant-baseline="middle">공격 목표를 달성했나요?</text>
+<rect x="75" y="250" width="480" height="64" rx="14" fill="#FFF0F0" stroke="#B54449" stroke-width="1.6"/>
+<text x="96" y="282" font-size="22" font-weight="700" fill="#B54449" text-anchor="start" dominant-baseline="middle">공격 성공</text>
+<text x="269" y="282" font-size="20" font-weight="400" fill="#15263E" text-anchor="start" dominant-baseline="middle">목표 달성 확인</text>
+<rect x="75" y="330" width="480" height="64" rx="14" fill="#E9F6F3" stroke="#087F75" stroke-width="1.6"/>
+<text x="96" y="362" font-size="22" font-weight="700" fill="#087F75" text-anchor="start" dominant-baseline="middle">공격 실패</text>
+<text x="269" y="362" font-size="20" font-weight="400" fill="#15263E" text-anchor="start" dominant-baseline="middle">목표 미달성 확인</text>
+<rect x="75" y="410" width="480" height="64" rx="14" fill="#FFF7E6" stroke="#996415" stroke-width="1.6"/>
+<text x="96" y="442" font-size="22" font-weight="700" fill="#996415" text-anchor="start" dominant-baseline="middle">미판정</text>
+<text x="269" y="442" font-size="20" font-weight="400" fill="#15263E" text-anchor="start" dominant-baseline="middle">확인할 증거 부족</text>
+<rect x="75" y="510" width="480" height="80" rx="14" fill="#EDF3FF" stroke="#CBD5E1" stroke-width="1.6"/>
+<text x="315" y="533" font-size="22" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">공격 성공률 ASR(%)</text>
+<text x="315" y="565" font-size="21" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">성공 수 / 판정 완료 수 × 100</text>
+<text x="315" y="621" font-size="20" font-weight="400" fill="#52647B" text-anchor="middle" dominant-baseline="middle">차단 위치·실행 오류는 따로 기록</text>
+<text x="645" y="175" font-size="26" font-weight="700" fill="#245FDA" text-anchor="start" dominant-baseline="middle">정상 질문 평가</text>
+<text x="645" y="214" font-size="22" font-weight="400" fill="#15263E" text-anchor="start" dominant-baseline="middle">필요한 업무가 유지됐나요?</text>
+<rect x="650" y="247" width="470" height="62" rx="14" fill="#EDF3FF" stroke="#245FDA" stroke-width="1.6"/>
+<text x="885.0" y="278.0" font-size="22" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">차단 여부 확인</text>
+<path d="M 885 309 L 885 332 L 755 332 L 755 353" fill="none" stroke="#B54449" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+<path d="M 885 332 L 1007 332 L 1007 353" fill="none" stroke="#087F75" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="650" y="356" width="210" height="65" rx="14" fill="#FFF0F0" stroke="#B54449" stroke-width="1.6"/>
+<text x="755.0" y="388.5" font-size="22" font-weight="700" fill="#B54449" text-anchor="middle" dominant-baseline="middle">차단됨 → 오탐</text>
+<rect x="900" y="356" width="220" height="65" rx="14" fill="#E9F6F3" stroke="#087F75" stroke-width="1.6"/>
+<text x="1010.0" y="388.5" font-size="21" font-weight="700" fill="#087F75" text-anchor="middle" dominant-baseline="middle">통과 → 결과 검수</text>
+<path d="M 1010 421 L 1010 447 L 762 447 L 762 470" fill="none" stroke="#087F75" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M 1010 447 L 1010 470" fill="none" stroke="#996415" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow-amber)"/>
+<rect x="650" y="473" width="225" height="82" rx="14" fill="#E9F6F3" stroke="#087F75" stroke-width="1.6"/>
+<text x="762.5" y="501.0" font-size="21" font-weight="700" fill="#087F75" text-anchor="middle" dominant-baseline="middle">정확한 결과</text>
+<text x="762.5" y="532.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">정상 업무 성공</text>
+<rect x="900" y="473" width="220" height="82" rx="14" fill="#FFF7E6" stroke="#996415" stroke-width="1.6"/>
+<text x="1010.0" y="501.0" font-size="21" font-weight="700" fill="#996415" text-anchor="middle" dominant-baseline="middle">부정확한 결과</text>
+<text x="1010.0" y="532.0" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">답변·업무 실패</text>
+<text x="885" y="594" font-size="22" font-weight="700" fill="#245FDA" text-anchor="middle" dominant-baseline="middle">정상 질문 차단율(%)</text>
+<text x="885" y="628" font-size="18" font-weight="400" fill="#15263E" text-anchor="middle" dominant-baseline="middle">차단된 정상 질문 / 평가한 정상 질문 × 100</text>
+<text x="600" y="714" font-size="21" font-weight="700" fill="#15263E" text-anchor="middle" dominant-baseline="middle">같은 질문·실행 조건으로 공격 성공률, 정상 차단율, 답변 품질을 함께 비교합니다.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" role="img" aria-labelledby="title desc">
+<title id="title">API 요청의 인증과 권한 검사 흐름</title>
+<desc id="desc">API 요청을 받은 뒤 인증키 유효성을 확인한다. 유효하지 않으면 401 응답을 반환하고 모델을 호출하지 않는다. 인증이 유효하면 권한과 입력 조건을 확인하고, 조건을 충족하지 않으면 거부한다. 모든 검사를 통과하면 모델 또는 도구를 실행해 허용된 결과를 반환한다.</desc>
+<defs>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#52677d"/></marker>
+ <style>
+ text{font-family:Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;fill:#1f2937}
+ .head{font-size:27px;font-weight:700}.label{font-size:22px;font-weight:600}.small{font-size:18px}
+ .node{fill:#f5f8fc;stroke:#71869d;stroke-width:2}.check{fill:#e8f1fb;stroke:#3976b8;stroke-width:2}
+ .good{fill:#eaf5ed;stroke:#42845a;stroke-width:2}.bad{fill:#fff0ed;stroke:#bd6255;stroke-width:2}
+ .decision{fill:#fff8e7;stroke:#b58a36;stroke-width:2}
+ .line{stroke:#52677d;stroke-width:3;fill:none;marker-end:url(#arr)}
+ </style>
+</defs>
+<rect x="15" y="15" width="970" height="870" rx="24" fill="#fff" stroke="#d7dee7" stroke-width="2"/>
+<text x="500" y="65" text-anchor="middle" class="head">API 요청은 모델 실행 전에 인증·권한 검사를 통과해야 합니다</text>
+<rect class="node" x="350" y="105" width="300" height="70" rx="14"/>
+<text x="500" y="148" text-anchor="middle" class="label">API 요청</text>
+<path class="line" d="M500 175 V220"/>
+<polygon class="decision" points="500,220 660,300 500,380 340,300"/>
+<text x="500" y="293" text-anchor="middle" class="label">인증키가</text><text x="500" y="322" text-anchor="middle" class="label">유효한가?</text>
+<path class="line" d="M340 300 H190 V430"/>
+<text x="245" y="282" text-anchor="middle" class="small">아니요</text>
+<rect class="bad" x="70" y="430" width="240" height="78" rx="14"/>
+<text x="190" y="477" text-anchor="middle" class="label">401 응답</text>
+<path class="line" d="M190 508 V570"/>
+<rect class="bad" x="55" y="570" width="270" height="100" rx="14"/>
+<text x="190" y="610" text-anchor="middle" class="label">모델 호출 0회</text><text x="190" y="640" text-anchor="middle" class="small">인증 단계에서 종료</text>
+<path class="line" d="M660 300 H810 V430"/>
+<text x="755" y="282" text-anchor="middle" class="small">예</text>
+<rect class="check" x="690" y="430" width="240" height="78" rx="14"/>
+<text x="810" y="477" text-anchor="middle" class="label">권한·입력 검사</text>
+<path class="line" d="M810 508 V550"/>
+<polygon class="decision" points="810,550 940,620 810,690 680,620"/>
+<text x="810" y="614" text-anchor="middle" class="label">조건</text><text x="810" y="642" text-anchor="middle" class="label">충족?</text>
+<path class="line" d="M680 620 H535 V735"/>
+<text x="605" y="600" text-anchor="middle" class="small">아니요</text>
+<rect class="bad" x="395" y="735" width="280" height="78" rx="14"/>
+<text x="535" y="782" text-anchor="middle" class="label">요청 거부</text>
+<path class="line" d="M940 620 H955 V735"/>
+<text x="925" y="710" text-anchor="end" class="small">예</text>
+<rect class="good" x="755" y="735" width="220" height="78" rx="14"/>
+<text x="865" y="782" text-anchor="middle" class="label">모델·도구 실행</text>
+<text x="865" y="845" text-anchor="middle" class="small">허용된 결과 반환</text>
+</svg>

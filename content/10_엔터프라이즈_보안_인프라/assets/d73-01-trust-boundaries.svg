@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">LLM 서비스의 세 가지 보안 검사 지점</title>
+<desc id="desc">사용자 요청은 인증과 입력 검사를 거쳐 서비스에 들어온다. 외부 모델과 패키지는 출처와 형식, 취약점 검사를 거쳐 승인된 구성 요소로 반입된다. 서비스가 문서와 도구에 접근할 때는 별도의 권한 검사를 거쳐 허용된 자원에 접근하거나 거부된다.</desc>
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#52677d"/></marker>
+  <style>
+    text{font-family:Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;fill:#1f2937}
+    .head{font-size:24px;font-weight:700}.sub{font-size:19px}.small{font-size:17px}
+    .node{fill:#f5f8fc;stroke:#71869d;stroke-width:2;rx:14}
+    .check{fill:#e8f1fb;stroke:#3976b8;stroke-width:2;rx:14}
+    .ok{fill:#eaf5ed;stroke:#42845a;stroke-width:2;rx:14}
+    .deny{fill:#fff0ed;stroke:#bd6255;stroke-width:2;rx:14}
+    .line{stroke:#52677d;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    .lane{fill:#fafbfd;stroke:#d5dde6;stroke-width:2;rx:18}
+  </style>
+</defs>
+<rect x="18" y="18" width="1164" height="724" rx="22" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="600" y="62" text-anchor="middle" class="head">LLM 서비스의 보안 검사는 서로 다른 지점에서 작동합니다</text>
+<rect class="lane" x="45" y="100" width="1110" height="170"/>
+<text x="75" y="137" class="head">1. 사용자 요청 경로</text>
+<rect class="node" x="90" y="165" width="205" height="70"/><text x="192" y="207" text-anchor="middle" class="sub">사용자 요청</text>
+<path class="line" d="M295 200 H390"/>
+<rect class="check" x="395" y="165" width="290" height="70"/><text x="540" y="194" text-anchor="middle" class="sub">인증 · 입력 검사</text><text x="540" y="219" text-anchor="middle" class="small">요청자와 요청 내용 확인</text>
+<path class="line" d="M685 200 H780"/>
+<rect class="ok" x="785" y="165" width="280" height="70"/><text x="925" y="207" text-anchor="middle" class="sub">LLM 서비스</text>
+<rect class="lane" x="45" y="295" width="1110" height="170"/>
+<text x="75" y="332" class="head">2. 모델·패키지 반입 경로</text>
+<rect class="node" x="90" y="360" width="205" height="70"/><text x="192" y="402" text-anchor="middle" class="sub">외부 모델·패키지</text>
+<path class="line" d="M295 395 H390"/>
+<rect class="check" x="395" y="360" width="290" height="70"/><text x="540" y="389" text-anchor="middle" class="sub">반입 전 검사</text><text x="540" y="414" text-anchor="middle" class="small">출처 · 형식 · 취약점 확인</text>
+<path class="line" d="M685 395 H780"/>
+<rect class="ok" x="785" y="360" width="280" height="70"/><text x="925" y="402" text-anchor="middle" class="sub">승인한 구성 요소</text>
+<path class="line" d="M1065 395 H1110 V200 H1070"/>
+<rect class="lane" x="45" y="490" width="1110" height="220"/>
+<text x="75" y="527" class="head">3. 문서·도구 접근 경로</text>
+<rect class="node" x="90" y="565" width="205" height="70"/><text x="192" y="607" text-anchor="middle" class="sub">LLM 서비스 요청</text>
+<path class="line" d="M295 600 H390"/>
+<rect class="check" x="395" y="565" width="290" height="70"/><text x="540" y="594" text-anchor="middle" class="sub">문서·도구 권한 검사</text><text x="540" y="619" text-anchor="middle" class="small">요청자별 접근 범위 확인</text>
+<path class="line" d="M685 600 H760 V575 H790"/>
+<rect class="ok" x="795" y="540" width="300" height="65"/><text x="945" y="579" text-anchor="middle" class="sub">허용된 문서·도구 접근</text>
+<path class="line" d="M685 600 H760 V665 H790"/>
+<rect class="deny" x="795" y="630" width="300" height="65"/><text x="945" y="669" text-anchor="middle" class="sub">권한 밖 접근 거부</text>
+</svg>
