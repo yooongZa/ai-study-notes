@@ -12,8 +12,16 @@ body[data-slug="index"] #quartz-body {
     }
   }
 
-  > .sidebar.right > .backlinks {
+  > .sidebar.right {
     display: none;
+  }
+
+  .page-header .graph {
+    margin-bottom: 1.5rem;
+
+    > .graph-outer {
+      height: clamp(11rem, 32svh, 20rem);
+    }
   }
 
   .recent-notes,
