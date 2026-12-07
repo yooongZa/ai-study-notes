@@ -162,13 +162,12 @@ Flatten은 배치 이외의 축을 하나의 특성 축으로 합친다. (32,16,
 import torch
 from torch import nn
 
-model = nn.Sequential(
-    nn.Conv2d(1, 16, kernel_size=3, padding=1),
-    nn.ReLU(),
-    nn.MaxPool2d(2),
-    nn.Flatten(),
-    nn.Linear(16 * 14 * 14, 10),
-)
+model = nn.Sequential()
+model.add_module("local_features", nn.Conv2d(1, 16, kernel_size=3, padding=1))
+model.add_module("positive_features", nn.ReLU())
+model.add_module("half_resolution", nn.MaxPool2d(kernel_size=2))
+model.add_module("feature_vector", nn.Flatten())
+model.add_module("class_scores", nn.Linear(16 * 14 * 14, 10))
 x = torch.randn(32, 1, 28, 28)
 for layer in model:
     x = layer(x)
@@ -216,20 +215,7 @@ flowchart LR
 
 VGG는 주로 3×3 합성곱과 ReLU를 반복하고 일정 구간마다 2×2 MaxPooling을 사용한다. 이 패턴을 여러 번 쌓아 깊은 CNN을 구성한다.
 
-```python
-import torch
-from torch import nn
-
-block = nn.Sequential(
-    nn.Conv2d(3, 64, 3, padding=1),
-    nn.ReLU(),
-    nn.Conv2d(64, 64, 3, padding=1),
-    nn.ReLU(),
-    nn.MaxPool2d(2),
-)
-x = torch.randn(8, 3, 224, 224)
-print(block(x).shape)  # (8, 64, 112, 112)
-```
+예를 들어 RGB 이미지 8장을 넣고 첫 합성곱이 채널을 64개로 늘린다고 하자. 한 변이 224픽셀인 입력에 패딩 1, 보폭 1로 3×3 합성곱을 두 번 적용하면 공간 크기는 그대로다. 각 합성곱 뒤에 ReLU를 적용하고 마지막에 2×2 영역에서 최댓값을 고르면 출력은 (8, 64, 112, 112)가 된다.
 
 합성곱은 padding=1, stride=1이므로 공간 크기를 유지한다. MaxPooling에서 공간 크기가 절반으로 감소한다. 이후 블록에서 채널 수를 128, 256, 512 등으로 늘리면서 특징을 학습할 수 있다.
 

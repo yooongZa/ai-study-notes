@@ -226,11 +226,11 @@ shape은 각 축의 길이, ndim은 축의 개수, dtype은 원소를 저장하�
 ```python
 import torch
 
-x = torch.tensor([[1., 2., 3.], [4., 5., 6.]])
-print(x.shape)    # torch.Size([2, 3])
-print(x.ndim)     # 2
-print(x.dtype)    # 보통 torch.float32
-print(x.device)   # cpu
+# 두 관측소에서 세 시간 동안 기록한 온도
+x = torch.tensor([[8, 11, 15], [4, 9, 13]], dtype=torch.float32)
+print("관측소와 시간 축:", tuple(x.shape))
+print("축 수와 자료형:", x.ndim, x.dtype)
+print("계산 장치:", x.device)
 ```
 
 정수 텐서는 일반적으로 정수형, 실수 텐서는 기본 설정에서 float32로 만들어진다. 모델 입력의 실수 특성에는 float32를 자주 사용하고, 분류의 클래스 번호는 보통 torch.long(int64)으로 전달한다.
@@ -240,10 +240,10 @@ print(x.device)   # cpu
 텐서 x의 첫 번째 행은 x[0], 첫 번째 열의 모든 행은 x[:,0], 첫 번째 행의 두 번째 원소는 x[0,1]로 가져온다. x[0]은 배치 축이 사라져 shape이 (3,)이지만 x[0:1]은 shape이 (1,3)으로 배치 축을 유지한다.
 
 ```python
-print(x[0])      # [1., 2., 3.]
-print(x[:, 0])   # [1., 4.]
-print(x.mean(dim=0))  # 열별 평균: [2.5, 3.5, 4.5]
-print(x.sum(dim=1))   # 행별 합: [6., 15.]
+print(x[0])           # 첫 관측소의 기록은 8, 11, 15
+print(x[:, 0])        # 첫 시각의 관측값은 8과 4
+print(x.mean(dim=0))  # 시각별 평균은 6, 10, 14
+print(x.sum(dim=1))   # 관측소별 합계는 34와 26
 ```
 
 dim은 어느 축을 기준으로 계산할지 지정한다. 위의 mean(dim=0)은 0번 축에 있는 두 행을 평균 내므로 결과는 열의 수인 3개가 된다. keepdim=True를 지정하면 계산 후에도 길이 1인 축을 유지한다.
@@ -283,11 +283,10 @@ cat에서는 이어 붙일 축을 제외한 나머지 축의 크기가 같아야
 Broadcasting(브로드캐스팅)은 형태가 다른 텐서끼리 연산할 때 크기가 1인 축을 확장한 것처럼 처리하는 규칙이다.
 
 ```python
-x = torch.tensor([[1., 2., 3.], [4., 5., 6.]])
-bias = torch.tensor([10., 20., 30.])
+# 모든 관측소에 같은 시각별 보정량을 적용한다.
+bias = torch.tensor([0.5, -0.5, 1.0], dtype=x.dtype, device=x.device)
 print(x + bias)
-# [[11., 22., 33.],
-#  [14., 25., 36.]]
+# 첫 행은 8.5, 10.5, 16.0이고 둘째 행은 4.5, 8.5, 14.0이다.
 ```
 
 x의 형태는 (2,3), bias의 형태는 (3,)이다. bias는 두 행에 동일하게 더해진다. 일반적으로 마지막 축부터 비교하여 크기가 같거나 하나가 1이면 브로드캐스팅할 수 있다. 배치 전체에 같은 편향을 더하는 신경망 계산이 대표적인 활용 사례다.

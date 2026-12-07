@@ -345,25 +345,10 @@ def compute_metrics(eval_pred):
 
 `compute_metrics()`는 평가 중 얻은 로짓과 정답을 받아 지표를 반환하는 함수다. `np.argmax()`로 클래스 번호를 선택하고 비교한 결과의 평균을 계산하면 정확도가 나온다. 네 개의 예측 중 세 개가 맞았다면 0.75다.
 
-아래는 연결 구조를 보여주는 예시다. 모델, 검증 데이터 등은 먼저 준비해야 한다.
-
-```python
-from transformers import Trainer
-
-trainer = Trainer(
-    model=classification_model,
-    args=args,
-    train_dataset=train_tokenized,
-    eval_dataset=valid_tokenized,
-    data_collator=collator,
-    compute_metrics=compute_metrics,
-)
-trainer.train()
-```
+학습 데이터와 검증 데이터를 따로 지정한 뒤, 배치를 만드는 함수와 위에서 정의한 평가 함수를 Trainer에 전달한다. 검증할 때마다 데이터 분할과 지표 계산 함수가 같아야 모델을 바꾼 효과를 비교할 수 있다.
 
 학습률이나 에포크를 변경하면 검증 성능이 달라질 수 있다. 배치 길이를 조절하면 학습 시간과 메모리가 달라질 수 있다. 따라서 동일한 조건에서 하나의 변수를 변경하고 정확도와 실행 시간을 각각 기록해야 효과를 구분할 수 있다.
 
-다음 과제 기록은 실제 한국어 영화 리뷰 분류에서 학습률과 버케팅을 조정한 결과다. 검증 정확도와 실행 시간을 비교하며 설정 변경의 효과를 확인한다.
 
 ## 이해 확인
 
