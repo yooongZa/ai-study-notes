@@ -38,7 +38,8 @@ const homeGraph = ConditionalRender({
 export const layout = await loadQuartzLayout({
   byPageType: {
     content: {
-      beforeBody: [...(standard.defaults.beforeBody ?? []), homeGraph, homeNotes],
+      beforeBody: [...(standard.defaults.beforeBody ?? []), homeGraph],
+      afterBody: [homeNotes, ...(standard.defaults.afterBody ?? [])],
     },
   },
 })

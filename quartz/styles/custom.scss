@@ -24,6 +24,24 @@ body[data-slug="index"] #quartz-body {
     }
   }
 
+  article #단원별-목차 + ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
+    gap: 0.3rem 0.75rem;
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin: 0;
+      padding: 0;
+    }
+
+    a {
+      display: block;
+      word-break: keep-all;
+    }
+  }
+
   .recent-notes,
   .recent-notes > .recent-ul {
     min-width: 0;
