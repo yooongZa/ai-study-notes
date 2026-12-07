@@ -6,6 +6,8 @@ import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/conf
 export default await loadQuartzConfig()
 
 const standard = await loadQuartzLayout()
+// Slugs start with the chapter number, then the lesson number within that chapter.
+const lessonOrder = new Intl.Collator("en", { numeric: true })
 const homeNotes = ConditionalRender({
   condition: ({ fileData }) => fileData.slug === "index",
   component: RecentNotes({
@@ -14,6 +16,7 @@ const homeNotes = ConditionalRender({
     hideFolderPages: true,
     hideTagPages: true,
     showTags: false,
+    sort: (a, b) => lessonOrder.compare(a.slug ?? "", b.slug ?? ""),
   }),
 })
 
