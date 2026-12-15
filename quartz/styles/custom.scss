@@ -1,5 +1,17 @@
 @use "./variables.scss" as *;
 
+// Quartz already renders an inline icon for these links.
+article a.external-link:has(> .external-icon) {
+  background-image: none;
+  padding-inline-end: 0;
+}
+
+@media screen {
+  article .callout.question.is-collapsible.is-collapsed > .callout-content {
+    display: none;
+  }
+}
+
 body[data-slug="index"] #quartz-body {
   .sidebar.left .page-title {
     font-size: 1.45rem;
