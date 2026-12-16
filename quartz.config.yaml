@@ -11,9 +11,12 @@ configuration:
     - private
     - templates
     - .obsidian
+  # Only the build fetches fonts. Readers load the packaged files from Pages.
+  fonts:
+    fontOrigin: selfHosted
   theme:
-    fontOrigin: googleFonts
-    cdnCaching: true
+    fontOrigin: local
+    cdnCaching: false
     typography:
       header: Nanum Gothic
       body: Nanum Gothic
